@@ -1,0 +1,42 @@
+# Where the primary data and the results of earlier steps are. Fill in the <...> values for your copies
+# (README.md: primary data; each step's README says which keys it reads). Relative paths are relative to
+# the repository root.
+dataset_tag: eukaryoma_1328sp_20261101
+laptop:
+  unfiltered_species_list: pipeline/01_dataset/inputs/eukaryoma_OG_dataset_1.3_species_list.csv
+  dataset_dir: <newdb2_wHplus30_p200c10o5g2>
+  species_tree: <PORIFIRST_species_tree.nwk>
+  omark_example_dir: <fig1_omark>
+  legacy_stats_dir: <{dataset_tag}>
+  go_enrichment_dir: <GOEA-c3a63b1a74ad82f85c3717f8b71e07aa>
+  gofigure: <gofigure.py>
+  gofigure_python: <python>
+  family_reports_dir: <family_reports_e85f9oWLKo>
+  root_balance_table: <reroot_report.tsv.gz>
+  roothogs_table: <RootHOGs.tsv>
+  cteno_audit_paper: <dup_audit_20261207_reroot>
+  cteno_audit_cteno: <dup_audit_20261207_1718_reroot>
+  cteno_families_paper: <family_reports_20261208_reroot>
+  cteno_families_cteno: <family_reports_20261207_1718_reroot>
+  cteno_dup_detail_paper: <dup_audit_backbone_detail>
+  cteno_dup_detail_cteno: <dup_audit_backbone_detail>
+  cteno_roothogs_paper: <RootHOGs.tsv>
+  cteno_roothogs_cteno: <RootHOGs.tsv>
+  cteno_species: <protein_species.tsv.gz>
+  eukaryoma_website: https://eukaryoma.unil.ch
+  browser_ids_table: checks/website_All.Nov2026/roothog_ids_human.tsv.gz
+  oma11_dir: <oma11_proteomes>
+  oma11_roothogs: <roothogs_oma11.tsv.gz>
+  oma11_roothogs_before: <oma11_rows.tsv.gz>
+  audit_before_roothogs: <roothogs.tsv.gz>
+  omark_benchmark_dir: <benchmark_20261125>
+  omark_cluster_results_dir: <cluster_results_20261125>
+  omark_report_dir: <omark_eukaryoma>
+  ncbi_taxonomy_db: ~/.etetoolkit/taxa.sqlite
+cluster:
+  repo_dir: <eukaryoma_paper_figure_generation>
+  ssh_host: <ssh_host>
+  conda_env: eukaryoma
+  fastoma_out_folder: <641bfc73cf73deb7d6020bd0977a98>
+  work_dir: <{tag}>
+  results_dir: <intermediate>

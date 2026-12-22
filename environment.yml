@@ -1,0 +1,20 @@
+# Laptop and pyham steps (versions of the environment they ran in). FastOMA, OMArk, omamer and BUSCO: the versions
+# are in the README of the steps that use them.
+name: eukaryoma-data
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.9
+  - pandas=2.3.3
+  - numpy=1.26.4
+  - lxml=4.9.3
+  - pyyaml=6.0.3
+  - ete3=3.1.3
+  - requests=2.32.5
+  - matplotlib            # imported by the library
+  - tmalign               # pipeline/07_literature/stage_older_support.py
+  - go-figure             # GO-Figure summaries (step 08)
+  - pip
+  - pip:
+      - pyham==1.2.0

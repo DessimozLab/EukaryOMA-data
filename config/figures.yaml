@@ -1,0 +1,297 @@
+# Figure parameters. Paths are in config/paths.yaml.
+#
+# Tree nodes are written as in the FastOMA species tree: NCBI taxids as strings ('33208')
+# or the names of the clades added by the tree resolution ('Choanozoa', 'Filasterea_Atreyea').
+# FastOMA calls the root of the tree 'internal_0'.
+
+# orthoXML completeness filters: HOGs whose CompletenessScore (stored by FastOMA in every HOG of
+# FastOMA_HOGs.orthoxml) is below the threshold are removed. 'unfiltered' = the original orthoXML.
+# The cluster step filters the original orthoXML itself (extract.filter_mode) and writes one
+# data/intermediate/<tag>/<filter>/ folder per entry.
+thresholds: [unfiltered, '0.1', '0.2', '0.3']
+
+# HOGs the figures are drawn from (EUKFIG_HOGS overrides it):
+#   fastoma = the rootHOGs as FastOMA wrote them: data/intermediate/<dataset_tag>/
+#   reroot  = every rootHOG first cut at its supported level, then filtered as above:
+#             data/intermediate/<dataset_tag>.reroot_f<min_frac>_s<min_species>/ (<dataset_tag>.reroot/
+#             at the kit's defaults 0.05 / 2) (pipeline/02_hogs_ancestral_genomes/orthoxml_reroot.py).
+#             A few proteins of distant lineages put a family at the eukaryote root; the supported level
+#             is the deepest one where the lineages other than the dominant one together have members in
+#             >= min_frac of their species and in >= min_species species.
+# `python run.py compare fastoma reroot` draws both side by side (compare/index.html).
+hogs: reroot
+# 0.05 / 1 since 2026-11-04 (the defaults of the kit's root_balance.py are 0.05 / 2). With min_frac 0.05,
+# min_species 1 instead of 2 only changes a level where exactly 1 species outside the dominant lineage has
+# members and that side has 2-20 species: run of 2026-11-01, 317,714 rootHOGs dissolved instead of 769,145
+# (kit sweep reroot_sweep_e85f9oWLKo). Tables: data/intermediate/<dataset_tag>.reroot_f0.05_s1/
+reroot: {min_frac: 0.05, min_species: 1}
+
+# Display labels. Anything not listed: NCBI name for taxids, '_' shown as ' ' otherwise.
+node_labels:
+  internal_0: Eukaryota
+  '2759': Eukaryota
+  Opimoda_plus: Opimoda+
+  Diphoda_plus: Diphoda+
+  Haptista_plus: Haptista+
+  Haptista_plus_SAR: Haptista+ & SAR
+  Filasterea_Atreyea: Filasterea & Atreyea
+  Capsaspora_Pigoraptor: Capsaspora & Pigoraptor
+  CRuMs_Amorphea: CRuMs & Amorphea
+  Breviatea_Apusomonadida: Breviatea & Apusomonadida
+  Archaeplastida_Pancryptista: Archaeplastida & Pancryptista
+  Glaucophyta_Chloroplastida: Glaucophyta & Chloroplastida
+  Rhodophyta_Rhodelphis: Rhodophyta & Rhodelphis
+  Rhodophyta_Rhodelphis_Picozoa: Rhodophyta, Rhodelphis & Picozoa
+  Telonemia_Haptophyta: Telonemia & Haptophyta
+  Diaphoretickes_core: Diaphoretickes (core)
+
+# ---- what the cluster step extracts (pipeline/02_hogs_ancestral_genomes/extract_intermediate.py) -----------------------
+extract:
+  # how a filter is computed from the original orthoXML (pipeline/02_hogs_ancestral_genomes/orthoxml_filter.py):
+  #   fastoma = same groups as FastOMA's filter_orthoxml_completeness.py (the _filt_<thr> files used
+  #             so far): a HOG below the threshold is removed, and so is any parent left without an
+  #             orthologGroup child (up the tree);
+  #   score   = only the HOGs below the threshold are removed.
+  filter_mode: fastoma
+  # pyham 1.2.0 puts a HOG with a duplication at its own level (copies spanning the MRCA of its children)
+  # at that MRCA and then adds a phantom gene to every ancestral genome up to the root (lost on every side
+  # branch). true: pipeline/02_hogs_ancestral_genomes/pyham_fix.py lifts such a HOG to the duplication's level, as pyham does when all
+  # children share one genome and as FastOMA's TaxRange says. Changing it remakes the tables.
+  pyham_duplication_fix: true
+  # gained / duplicated / lost / retained HOG lists on the branch parent -> node
+  focus_nodes: ['33208']
+  # extra (descendant, ancestor) comparisons over several branches;
+  # ['33208', 'Holozoa'] is the comparison of analysis_v1.ipynb
+  compare_nodes:
+    - ['33208', 'Holozoa']
+  # per-gene root-HOG level of these species (Fig 2 uses 45351, N. vectensis)
+  species_genes: ['45351', '9606']
+  # members of these species are listed for every gained / duplicated / lost HOG (input for GO
+  # tools): human for gains and duplications, S. rosetta for HOGs lost on the way to Metazoa
+  annotation_species: ['9606', '946362']
+
+# ---- figure_sources/dataset: the EukaryOMA dataset ------------------------------------------------------
+fig1:
+  # proteome id (3rd column of the species list) -> source and group; first match wins;
+  # the order is the plot order
+  sources:
+    - {pattern: '^YAN_NCBI_', source: NCBI, group: Reference proteomes}
+    - {pattern: '^YAN_ENS_', source: Ensembl, group: Reference proteomes}
+    - {pattern: '^EUK3_', source: EukProt v3, group: Specialized databases}
+    - {pattern: '^LUK_', source: LukProt, group: Specialized databases}
+    - {pattern: '^MICH_', source: Publications, group: Personal collection}
+    - {pattern: '^HEL_', source: ENA + Helixer, group: Personal collection}
+    - {pattern: '^BR3_', source: ENA + BRAKER3, group: Personal collection}
+  reference_groups: [Reference proteomes]
+  ranks: [species, genus, family, order, class, phylum, kingdom]
+
+  # OMArk example panel: OMArk output folder name -> label (plot order)
+  omark_example:
+    - {id: MICH_Salpingoeca_rosetta_Schultz, label: Salpingoeca rosetta}
+    - {id: MICH_Creolimax_fragrantissima_Schultz, label: Creolimax fragrantissima}
+    - {id: MICH_Capsaspora_owczarzaki_Schultz_A, label: Capsaspora owczarzaki}
+    - {id: LUK_Corallochytrium_limacisporum_H, label: Corallochytrium limacisporum}
+    - {id: MICH_Chromosphaera_perkinsii, label: Chromosphaera perkinsii}
+
+  # collapsed tree of the filtered dataset
+  tree:
+    # which proteomes are counted:
+    #   run       = species of the FastOMA run (data/intermediate/<tag>/run_species.txt, else the
+    #               leaves of data/intermediate/<tag>/<filter>/branch_stats.tsv); falls back to
+    #   proteomes = proteomes.txt of the dataset folder; falls back to
+    #   filtered  = every row of filtered_df_saved_*.csv
+    species: run
+    groups:
+      - {node: Holomycota, label: Holomycota, triangle: true}
+      - {node: Teretosporea, label: Teretosporea, triangle: true}
+      - {node: '2687318', label: Filasterea}
+      - {node: Atreyea, label: Atreyea}
+      - {node: '28009', label: Choanoflagellata}
+      - {node: '6040', label: Porifera}
+      - {node: '10197', label: Ctenophora}
+      - {node: '10226', label: Placozoa}
+      - {node: '6073', label: Cnidaria}
+      - {node: '1312402', label: Xenacoelomorpha}
+      - {node: '33511', label: Deuterostomia, triangle: true}
+      - {node: '33317', label: Protostomia, triangle: true}
+    # everything outside `ingroup` as one leaf (set to null to show every outside clade)
+    outgroup: {ingroup: '33154', label: Non-opisthokonta, triangle: true}
+    highlight: {node: '33208', label: "Last Metazoan\nCommon Ancestor"}
+
+  # clade counts for the dataset comparison table of the manuscript (EukaryOMA column)
+  clade_table:
+    - {node: '6040', label: Porifera}
+    - {node: '10197', label: Ctenophora}
+    - {node: '10226', label: Placozoa}
+    - {node: '6073', label: Cnidaria}
+    - {node: '28009', label: Choanoflagellata}
+    - {node: '2687318', label: Filasterea}
+    - {node: Atreyea, label: Atreyea}
+    - {node: '127916', label: Ichthyosporea}
+    - {node: Pluriformea, label: Corallochytrea / Pluriformea}
+    - {node: '2686024', label: Nucleariidae (Rotosphaerida)}
+    - {node: '4751', label: Fungi}
+    - {node: '33213', label: Bilateria}
+    - {node: '33208', label: Metazoa (total)}
+    - {node: Holozoa, label: Holozoa (total)}
+    - {node: '33154', label: Opisthokonta (total)}
+
+# ---- figure_sources/oma_benchmark: EukaryOMA vs OMA on the shared genomes ------------------------
+fig2:
+  species: '45351'
+  species_label: Nematostella vectensis
+  oma_code: NEMVE          # OMA genome code (prefix of the OMA protein ids)
+  focus_level: '33208'     # subsets: genes in Metazoa-rooted HOGs (EukaryOMA / OMA)
+  main_threshold: unfiltered
+  supplementary_thresholds: ['0.3']
+  # 'aligned': every level of the lineage on the x axis, levels absent from OMA marked.
+  # 'legacy' : the stacked layout of toolbox.OmaDBcompare.plot_data_counts. Both are written.
+  style: aligned
+
+# ---- figure_sources/ancestral_metazoa: ancestral gene content of Metazoa -------------------------------------------
+fig3:
+  focus_node: '33208'
+  # thresholds compared in the phylostratigraphy table (all of `thresholds` by default)
+  thresholds: [unfiltered, '0.1', '0.2', '0.3']
+  # nodes of the cut phylostratigraphy tree (unary nodes in between are skipped)
+  phylostrat_nodes: [internal_0, '33154', Holozoa, Teretosporea, Filozoa, '2687318', Filasterea_Atreyea,
+                     Choanozoa, '28009', '33208', '6040', '6072', '10197', Parahoxozoa, '10226',
+                     Planulozoa, '6073', '33213']
+  # ancestral genome size along root-to-leaf paths
+  # domain architectures new in Metazoa (figure_sources/ancestral_metazoa/make_domains.py; human genes, CATH/Gene3D from the website)
+  domains:
+    threshold: '0.3'         # orthoXML filter of the panels (the table also has the unfiltered HOGs)
+    last_node: '33213'       # nodes of the human lineage shown up to Bilateria; the younger ones summed
+    top: 15                  # architectures drawn
+    short_names:             # display names of a few CATH superfamilies (the table keeps CATH's names)
+      '2.10.110.10': LIM (cysteine-rich)
+      '1.10.260.40': POU-specific (lambda-repressor-like)
+      '2.60.200.10': SMAD MH2 (SMAD/FHA)
+      '3.90.520.10': SMAD MH1
+      '3.30.200.20': kinase N-lobe
+      '1.10.510.10': kinase C-lobe
+      '2.10.60.10': Ly6/uPAR (CD59-like)
+      '1.10.10.60': homeodomain-like
+      '1.20.1070.10': 7TM (rhodopsin-like)
+      '3.30.2460.20': Wnt C-terminal
+      '1.10.2000.10': Frizzled CRD
+      '2.130.10.130': integrin alpha beta-propeller
+      '2.60.40.1460': integrin alpha thigh
+      '2.60.40.1510': integrin alpha calf-1
+      '2.60.40.1530': integrin alpha calf-2
+      '1.20.5.930': integrin alpha TM
+  genome_size:
+    threshold: '0.3'
+    supplementary_thresholds: [unfiltered]   # also drawn (fig3b_genome_size_<n>_unfiltered) for the supplement
+    panels:
+      - title: Early-branching metazoans
+        species:
+          '400682': A. queenslandica
+          '27923': M. leidyi
+          '10228': T. adhaerens
+          '45351': N. vectensis
+          '6087': H. vulgaris
+      - title: Unicellular holozoans
+        species:
+          '946362': S. rosetta
+          '81824': M. brevicollis
+          '192875': C. owczarzaki
+          '470921': C. fragrantissima
+          '98351': C. limacisporum
+    # labelled ticks (backbone nodes), in root-to-leaf order
+    tick_nodes: [internal_0, Opimoda_plus, Opimoda, CRuMs_Amorphea, Amorphea, Obazoa, '33154', Holozoa, Filozoa,
+                 Choanozoa, '33208', '6072', Parahoxozoa, Planulozoa]
+  go:
+    p_column: p_bonferroni
+    max_p: 0.05
+    top_n: 12             # terms per GO aspect in the dot plot
+    min_depth: 3          # GO terms of depth 1-2 (e.g. 'biological regulation', 'organelle') left out of the dot plot, the
+                          # GO-Figure input and the GO table (GOEA column GO_depth)
+    gofigure_mode: standard-plus
+    # GO-Figure summary (fewer, larger clusters than GO-Figure's defaults, which draw ~100 overlapping circles): only the
+    # terms with p_bonferroni <= 0.05 (-v), terms merged from a semantic similarity of 0.3 (-si; default 0.5), at most 20
+    # clusters drawn (-a; default 50), on the terms of GO depth >= min_depth. Run in the enrichment folder:
+    #   gofigure.py -i gofig_inp_min_depth3.tsv -o gofig_out_summary_depth3 -j standard-plus -v 0.05 -si 0.3 -a 20
+    # (gofig_inp_min_depth3.tsv = gofig_inp.tsv without the terms of GO depth < 3; `python figure_sources/ancestral_metazoa/make_ancestral_metazoa.py
+    # --run-gofigure` does the same from the staged table). gofig_out = GO-Figure's defaults on all terms.
+    gofigure_args: ['-v', '0.05', '-si', '0.3', '-a', '20']
+    gofigure_output: gofig_out_summary_depth3   # the GO-Figure folder the panels are drawn from
+
+# ---- figure_sources/ancestral_metazoa, literature comparison (figure_sources/ancestral_metazoa/make_literature.py, pipeline/07_literature/stage_older_support.py) --------
+fig3_literature:
+  # families that the literature dates to the animal stem but EukaryOMA dates older (fig3f, supplementary table)
+  older:
+    # proteomes left out of the outgroup counts: their protein ids contradict their place in the species tree
+    exclude_species:
+      '462645': Symbiodinium sp. type D1a in the species tree, but its protein ids are LP00177_Acanthoecidae_sp (a choanoflagellate name)
+    # an older origin is well supported when the driver rootHOG (the rootHOG of the family's oldest human genes) has
+    # these, and no human gene that Paps & Holland or Richter et al. date older (else: merged with an older family):
+    well_supported:
+      min_completeness: 0.5     # completeness score of the rootHOG (the score of the website's HOG page)
+      min_superfamilies: 2      # the human genes' architecture has >= 2 CATH superfamilies (one domain fits any homolog)
+      min_species_full: 2       # non-animal species with a member that carries the human genes' full CATH architecture
+      min_share_full: 0.5       # the same, as a share of the non-animal species with a domain-annotated member
+      min_tm_score: 0.5         # best TM-score human vs non-animal member (AlphaFold models), when there is one
+    # supported: weaker evidence of an older origin (else: not supported)
+    supported:
+      min_completeness: 0.3
+      min_species_full: 1
+
+# ---- figure_sources/families: protein families ------------------------------------------------------------
+fig4:
+  families_table: config/fig4_families.tsv
+  # The paper splits the families (config/paper_layout.yaml): the benchmark and
+  # control families validate the HOGs (paper Figure 2), the families discussed as differences between EukaryOMA, OMA and
+  # the literature open the case studies (paper Figure 6). Each subset is drawn as fig4a_overview_levels_<name> and
+  # fig4b_profile_matrix_<name>, next to the panels of all families.
+  subsets:
+    validation: [benchmark, control]
+    casestudies: [unassigned, novel]
+  # merged families whose domain architectures support the merge (paper Figure 2): one panel each,
+  # fig4d_merge_domains_<family>, from the kit's families/<family>/domains.tsv
+  merge_examples: [integrin_alpha]
+  # x axis of the overview: lineage of this species in the run tree (seeds are human proteins)
+  lineage_species: '9606'
+  lineage_stop: '7711'     # cut the axis after Chordata (deeper levels are drawn at the end)
+  # species bins of the phylogenetic profiles; a species goes to the deepest bin whose taxid is
+  # in its lineage (NCBI lineage for OMA species, run-tree path for EukaryOMA species)
+  profile_clades:
+    - {label: Bilateria, taxids: ['33213']}
+    - {label: Cnidaria, taxids: ['6073']}
+    - {label: Placozoa, taxids: ['10226']}
+    - {label: Ctenophora, taxids: ['10197']}
+    - {label: Porifera, taxids: ['6040']}
+    - {label: Choanoflagellata, taxids: ['28009']}
+    - {label: Filasterea & Atreyea, taxids: ['2687318', '2977578', Filasterea_Atreyea]}
+    - {label: Teretosporea, taxids: ['127916', '98350', '2018064', Teretosporea]}
+    - {label: Holomycota, taxids: ['4751', '2686024', '2316435', '1498967', Holomycota]}
+    - {label: Amoebozoa, taxids: ['554915']}
+    - {label: other Amorphea, taxids: ['1401294', '2925400', '554296']}
+    - {label: CRuMs, taxids: ['2608240']}
+    - {label: Metamonada, taxids: ['2611341']}
+    - {label: Discoba, taxids: ['2611352']}
+    - {label: Archaeplastida, taxids: ['33090', '2763', '38254', '2598132', '419944']}
+    - {label: Cryptista & Haptista, taxids: ['3027', '2608109', '2830', '193537', '660925']}
+    - {label: SAR, taxids: ['2698737']}
+    - {label: other Eukaryota, taxids: ['2759', internal_0]}
+    - {label: Prokaryota, taxids: ['2', '2157']}
+
+# ---- figure_sources/omark: OMArk with EukaryOMA as the reference database (protist proteomes) ----------
+# Inputs: the OMArk benchmark (paths.yaml omark_*; staged into figure_sources/omark/data/ by `python run.py stage --only fig5`).
+fig5:
+  # main panels: proteomes of species that are not in EukaryOMA (the fair test); the other sets go to the supplement
+  # (reference: in the run, circular for OMArk-EukaryOMA; heldout_same_species: another proteome of a run species)
+  set: heldout
+  # one point per species: the median of its proteomes. 12 held-out species have 2-3 proteomes from EukProt v3 (EUK3_),
+  # LukProt (LUK_) and publications (MICH_); 11 of these pairs are the same proteome in two collections.
+  # false: one point per proteome (the medians of the kit's README).
+  per_species: true
+  # OMArk-OMA judged some protists at OMA's root (LUCA) or as bacteria (column oma_domain): their OMArk-OMA
+  # completeness is left out of the comparisons (the share of proteins without a family does not depend on the clade
+  # OMArk chooses, so it is kept)
+  exclude_oma_outside_eukaryota: true
+  # protist groups drawn with their own colour and marker in the scatter plots (in this order); the others are grey
+  groups: [Stramenopiles, Alveolata, Chlorophyta, Holozoa (protists), Haptista]
+  # "beyond OMA" panel: the species with the largest share of markers from families that OMA lacks (linclust rootHOGs)
+  # are labelled, by genus
+  label_top: 14

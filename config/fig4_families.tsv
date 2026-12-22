@@ -1,0 +1,42 @@
+family	label	category	include	seeds	expected_origin	expected_basis	reference	eukaryoma_hogs	oma_hogs	contributor	notes
+integrin_beta	Integrin beta	benchmark	yes	ITB1_HUMAN	Holozoa	Holozoa-wide					Holozoa-wide; human ITB1/3/5/6/7/8; sponge integrins expected in the same family
+integrin_alpha	Integrin alpha	benchmark	yes	ITA5_HUMAN,ITAV_HUMAN	Filozoa	present in Capsaspora and animals: LCA = Filozoa					integrin alpha present in Capsaspora (XP_004347912.2) and animals
+p53_p63_p73	p53/p63/p73	benchmark	yes	P53_HUMAN,P63_HUMAN,P73_HUMAN	Holozoa	P53 family in holozoans					P53 family in holozoans (choanoflagellates: S. rosetta XP_004991397.1); Capsaspora/Creolimax p53 only weakly supported
+RUNX	RUNX	benchmark	yes	RUNX1_HUMAN	Filozoa	Runx in Capsaspora and animals: LCA = Filozoa					Runx in Capsaspora (XP_004365751.1, XP_011270009.1) and animals
+hedgehog	Hedgehog	benchmark	yes	SHH_HUMAN	33208	fusion of the hedge domain only in animals					fusion of the extra (hedge) domain only in animals
+RHD_NFkB_NFAT	RHD (NF-kB/Rel/NFAT)	benchmark	yes	NFKB1_HUMAN,TF65_HUMAN,NFAC1_HUMAN	Holozoa	ichthyosporeans/filastereans have one-to-many orthologs					Rel homology domain proteins and NFAT arose from a duplication around the onset of animals; ichthyosporeans/filastereans one-to-many; choanoflagellates two orthologs (independent duplication); further vertebrate duplications
+NELF-A	NELF-A	benchmark	yes	NELFA_HUMAN	Filozoa	Capsaspora NELF-A: LCA = Filozoa					Capsaspora NELF-A XP_004348328.1
+COQ5	COQ5	control	yes	COQ5_HUMAN	internal_0	conserved in all eukaryotes (control)					conserved in all eukaryotes (control)
+COX15	COX15	control	yes	COX15_HUMAN	internal_0	conserved in all eukaryotes (control)					conserved in all eukaryotes (control)
+RPL8	RPL8	control	yes	RL8_HUMAN	internal_0	universal ribosomal protein (control; LUCA in OMA)					universal ribosomal protein uL2 (control)
+YAP1	YAP1	benchmark	yes	YAP1_HUMAN	Holozoa	Yorkie/YAP, holozoan					Yorkie/YAP, holozoan
+SMIM20	SMIM20	benchmark	yes	Q8N5G0	Choanozoa	S. rosetta ortholog: LCA = Choanozoa					small integral membrane protein; S. rosetta ortholog XP_004990696.1 (PTSG_08446)
+Eph_receptor	Eph receptor	unassigned	yes	ENSP00000420338							table row 'Ephrin' with seed ENSP00000420338 = EPHB1 (Eph receptor tyrosine kinase)
+PDLIM1	PDLIM1	unassigned	yes	PDLI1_HUMAN							PDZ-LIM
+PTPRA	PTPRA	unassigned	yes	PTPRA_HUMAN							receptor protein tyrosine phosphatase
+centralspindlin	Centralspindlin	unassigned	yes	KIF23_HUMAN,RGAP1_HUMAN							centralspindlin complex (KIF23/MKLP1 + RACGAP1/CYK-4)
+ECT2	ECT2	unassigned	yes	ECT2_HUMAN							RhoGEF ECT2
+coronin	Coronin	unassigned	yes	COR1A_HUMAN,CORO7_HUMAN							7 coronins in human: 1-6 single WD40 propeller, CORO7 double
+laminin	Laminin	unassigned	yes	LAMB1_HUMAN,LAMA5_HUMAN,LAMC1_HUMAN							domain change
+Wnt	Wnt	unassigned	yes	WNT1_HUMAN							WNT pathway, anus/mouth axis
+TGFb_BMP	TGF-beta/BMP	unassigned	yes	TGFB1_HUMAN,BMP4_HUMAN							TGFbeta/BMP, perpendicular axis
+PAX	PAX	unassigned	yes	PAX6_HUMAN							paired box TFs
+brachyury	Brachyury	unassigned	yes	TBXT_HUMAN							T-box (GATA-brachyury)
+merlin	Merlin (NF2)	unassigned	yes	MERL_HUMAN							NF2/merlin (ERM family)
+copine	Copine	unassigned	yes	CPNE1_HUMAN							copines: human brain and Paramecium
+ferlin	Ferlin	benchmark	yes	DYSF_HUMAN	33208	table: 'metazoa only'					table: metazoa only
+Unc13	Unc13	benchmark	yes	UN13A_HUMAN,B3RRI8,Q8RX56,O13683	Choanozoa	homologs in choanoflagellates					extended Unc13 family diverged from an ancestral Unc13 before metazoa (homologs in choanoflagellates)
+CCM3_PDCD10	CCM3/PDCD10	benchmark	yes	PDC10_HUMAN	Holozoa	animals, choanoflagellates, filastereans, ichthyosporeans, Corallochytrium					animals, choanoflagellates, filastereans, ichthyosporeans, Corallochytrium
+hemicentin	Hemicentin	unassigned	yes	HMCN1_HUMAN							large multidomain (Ig/EGF) protein
+cadherin	Cadherin	unassigned	yes	CADH1_HUMAN							classical cadherins
+histone_H4	Histone H4	control	yes	HUMAN11373	internal_0	core histone of the nucleosome, all eukaryotes (LECA)					core histone of the nucleosome, all eukaryotes (LECA); ultra-conserved
+histone_H3	Histone H3	control	yes	HUMAN83369,CAEEL11699	internal_0	core histone of the nucleosome, all eukaryotes (LECA)					core histone of the nucleosome, all eukaryotes (LECA); replication-dependent H3.1/H3.2 and replacement H3.3
+histone_H2A	Histone H2A	control	yes	H2A1B_HUMAN,H2AZ_HUMAN,H2AX_HUMAN	internal_0	core histone of the nucleosome, all eukaryotes (LECA)					core histone of the nucleosome, all eukaryotes (LECA); H2A.Z and H2AX ancient variants
+histone_H2B	Histone H2B	control	yes	HUMAN83391	internal_0	core histone of the nucleosome, all eukaryotes (LECA)					core histone of the nucleosome, all eukaryotes (LECA)
+histone_H1	Histone H1	control	yes	H14_HUMAN	internal_0	linker histone, in most eukaryotes but divergent					linker histone, in most eukaryotes but divergent
+NAP1	NAP1	control	yes	NP1L1_HUMAN	internal_0	nucleosome assembly protein, all eukaryotes (NAP1 in yeast and plants)					nucleosome assembly protein, all eukaryotes (NAP1 in yeast and plants)
+ASF1	ASF1	control	yes	ASF1A_HUMAN	internal_0	H3-H4 histone chaperone, all eukaryotes					H3-H4 histone chaperone, all eukaryotes
+FACT_SPT16	FACT SPT16	control	yes	SP16H_HUMAN	internal_0	FACT nucleosome reorganisation complex, all eukaryotes					FACT nucleosome reorganisation complex, all eukaryotes
+FACT_SSRP1	FACT SSRP1	control	yes	SSRP1_HUMAN	internal_0	FACT nucleosome reorganisation complex, all eukaryotes					FACT nucleosome reorganisation complex, all eukaryotes
+CAF1B	CAF-1 B	control	yes	CAF1B_HUMAN	internal_0	chromatin assembly factor 1 subunit B (replication-coupled H3-H4 deposition), all eukaryotes					chromatin assembly factor 1 subunit B (replication-coupled H3-H4 deposition), all eukaryotes
+HIRA	HIRA	control	yes	HIRA_HUMAN	internal_0	H3.3 chaperone of the HIR complex, all eukaryotes					H3.3 chaperone of the HIR complex, all eukaryotes

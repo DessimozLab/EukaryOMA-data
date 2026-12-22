@@ -1,0 +1,4 @@
+study	species	unicellular_holozoans	unit	in_metazoan_ancestor	gained_on_animal_stem	lost_on_animal_stem	human_genes_in_metazoan_ancestor	source
+Paps & Holland 2018	62 (44 animals)	5	homology groups (BLAST + MCL)	6,331	1,189 (25 core)	503	13,034 (55-60%)	Nat Commun 9:1730, Results and Supplementary Data 10 (sponge-first tree; ctenophore-first: 4,929 and 782)
+Richter et al. 2018	59 (21 animals)	22	gene families (probabilistic, presence >= 0.1)	~8,418	~1,944 (39 core)	~1,645	n/a (mouse, no human)	eLife 7:e34226, Results and figshare 5686984 file 6
+Fernández & Gabaldón 2020	231 (216 animals)	<=15 (outgroups incl. fungi)	orthogroups (phylome-based)	3,196 core orthogroups	% of each genome (Fig. 1b only)	% of each genome (Fig. 1c only)	n/a	Nat Ecol Evol 4:524, Results and Methods

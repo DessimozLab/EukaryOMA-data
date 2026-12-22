@@ -1,0 +1,62 @@
+family	category	symbols	sebepedros2017	rosrocher2021	brunetking2017	fernandezgabaldon2020	richter2018_text	fig4	note
+Wnt	signalling	WNT1,WNT2,WNT2B,WNT3,WNT3A,WNT4,WNT5A,WNT5B,WNT6,WNT7A,WNT7B,WNT8A,WNT8B,WNT9A,WNT9B,WNT10A,WNT10B,WNT11,WNT16	Metazoa	Metazoa	Metazoa			Wnt	SP17 p503 (WNT pathway not in non-metazoans); RR21 Fig 2b; BK17 intro (Wnt diversification on the stem)
+Frizzled	signalling	FZD1,FZD2,FZD3,FZD4,FZD5,FZD6,FZD7,FZD8,FZD9,FZD10		Metazoa					RR21 Fig 2b
+Dishevelled	signalling	DVL1,DVL2,DVL3		Metazoa					RR21 Fig 2b
+beta-catenin	signalling	CTNNB1,JUP		Metazoa					RR21 Fig 2b
+delta-catenin (p120)	adhesion	CTNND1,CTNND2,ARVCF		Metazoa					RR21 Fig 2b
+TGF-beta ligands	signalling	TGFB1,TGFB2,TGFB3,BMP2,BMP4,BMP5,BMP6,BMP7,BMP8A,BMP8B,BMP10,BMP15,GDF1,GDF2,GDF3,GDF5,GDF6,GDF7,GDF9,GDF10,GDF11,GDF15,INHA,INHBA,INHBB,INHBC,INHBE,NODAL,AMH,LEFTY1,LEFTY2,MSTN	Metazoa	Metazoa	Metazoa		Metazoa	TGF-beta/BMP	SP17 p503; RR21 Fig 2b; BK17 (BMP); Richter text (TGF-beta animal-specific)
+TGF-beta receptors	signalling	TGFBR1,TGFBR2,ACVR1,ACVR1B,ACVR1C,ACVR2A,ACVR2B,ACVRL1,BMPR1A,BMPR1B,BMPR2,AMHR2	Metazoa						SP17 p503 (TGF-beta pathway)
+SMAD	transcription factor	SMAD1,SMAD2,SMAD3,SMAD4,SMAD5,SMAD6,SMAD7,SMAD9	Metazoa	Metazoa					SP17 p503 (new TF class at the root of Metazoa); RR21 Fig 2b
+Hedgehog	signalling	SHH,IHH,DHH	Metazoa				Metazoa	Hedgehog	SP17 p503; Richter text; hedgling (Holozoa) has no human member
+Notch	signalling	NOTCH1,NOTCH2,NOTCH3,NOTCH4	Metazoa	Holozoa		Metazoa	pre-Metazoa		SP17 p503 (Notch pathway not in non-metazoans); RR21 Fig 2a; FG20 (animal hallmark, virtually no outgroup homologs); Richter abstract (predates the animal-choanoflagellate split)
+Delta/Jagged	signalling	DLL1,DLL3,DLL4,JAG1,JAG2	Metazoa	Holozoa		Metazoa	pre-Metazoa		as Notch
+JAK	signalling	JAK1,JAK2,JAK3,TYK2	Metazoa	Metazoa					SP17 p503 (JAK-STAT); RR21 Fig 2b
+STAT	transcription factor	STAT1,STAT2,STAT3,STAT4,STAT5A,STAT5B,STAT6	pre-Metazoa	Holozoa					SP17 Fig 3b; RR21 Fig 2a
+Toll-like receptors	signalling	TLR1,TLR2,TLR3,TLR4,TLR5,TLR6,TLR7,TLR8,TLR9,TLR10		Holozoa			pre-Metazoa		RR21 Fig 2a; Richter abstract
+Teneurins	signalling	TENM1,TENM2,TENM3,TENM4	pre-Metazoa	Holozoa					SP17 Fig 3b; RR21 Fig 2a
+Receptor tyrosine kinases	signalling	EGFR,ERBB2,ERBB3,ERBB4,INSR,IGF1R,INSRR,PDGFRA,PDGFRB,KIT,CSF1R,FLT3,FGFR1,FGFR2,FGFR3,FGFR4,KDR,FLT1,FLT4,EPHA1,EPHA2,EPHA3,EPHA4,EPHA5,EPHA6,EPHA7,EPHA8,EPHA10,EPHB1,EPHB2,EPHB3,EPHB4,EPHB6,ROR1,ROR2,MUSK,DDR1,DDR2,TIE1,TEK,MET,MST1R,RET,NTRK1,NTRK2,NTRK3,AXL,MERTK,TYRO3,ALK,LTK,ROS1,PTK7,RYK	Metazoa	pre-Holozoa	pre-Metazoa	pre-Metazoa		Eph receptor	SP17 p503 (unicellular RTKs are independent radiations: metazoan RTK families are animal-specific); RR21 Fig 2a (RTKs as a class); FG20 (present in most outgroups)
+Src kinases	signalling	SRC,YES1,FYN,FGR,LCK,HCK,LYN,BLK,FRK	pre-Metazoa	Holozoa					SP17 p503, Fig 3b; RR21 Fig 2a
+CSK	signalling	CSK,MATK	pre-Metazoa	Holozoa					SP17 p503, Fig 3b; RR21 Fig 2a
+Hippo core	signalling	STK3,STK4,LATS1,LATS2,SAV1,MOB1A,MOB1B,YAP1,WWTR1,TEAD1,TEAD2,TEAD3,TEAD4	pre-Metazoa	Holozoa				YAP1	SP17 p503 (present in Capsaspora); RR21 Fig 2a
+Crumbs and Fat	signalling	CRB1,CRB2,CRB3,FAT1,FAT2,FAT3,FAT4	Metazoa	Metazoa					SP17 p503, RR21 p5 (Hippo upstream receptors, animal-specific)
+MAGUKs	signalling	DLG1,DLG2,DLG3,DLG4,DLG5,MPP1,MPP2,MPP3,MPP4,PALS1,PALS2,MPP7,CASK,TJP1,TJP2,TJP3,MAGI1,MAGI2,MAGI3	pre-Metazoa	Holozoa					SP17 Fig 3b; RR21 Fig 2a
+PI3K class I	signalling	PIK3CA,PIK3CB,PIK3CD,PIK3CG	pre-Metazoa	pre-Holozoa					SP17 Fig 3b; RR21 Fig 2a
+GSK3	signalling	GSK3A,GSK3B	pre-Metazoa	pre-Holozoa					SP17 Fig 3b; RR21 Fig 2a
+MAPKs	signalling	MAPK1,MAPK3,MAPK4,MAPK6,MAPK7,MAPK8,MAPK9,MAPK10,MAPK11,MAPK12,MAPK13,MAPK14,MAPK15	pre-Metazoa	pre-Holozoa					SP17 Fig 3b; RR21 Fig 2a
+Integrin alpha	adhesion	ITGA1,ITGA2,ITGA2B,ITGA3,ITGA4,ITGA5,ITGA6,ITGA7,ITGA8,ITGA9,ITGA10,ITGA11,ITGAD,ITGAE,ITGAL,ITGAM,ITGAV,ITGAX	pre-Metazoa	Holozoa	pre-Metazoa			Integrin alpha	SP17 p501 (complete integrin adhesome in Capsaspora); RR21 Fig 2a; BK17 intro
+Integrin beta	adhesion	ITGB1,ITGB2,ITGB3,ITGB4,ITGB5,ITGB6,ITGB7,ITGB8	pre-Metazoa	Holozoa	pre-Metazoa			Integrin beta	as integrin alpha
+Classical cadherins	adhesion	CDH1,CDH2,CDH3,CDH4,CDH5,CDH6,CDH7,CDH8,CDH9,CDH10,CDH11,CDH12,CDH15,CDH18,CDH19,CDH20,CDH22,CDH24	Metazoa	Holozoa	pre-Metazoa			Cadherin	SP17 p501 (cadherin domains in choanoflagellates, classic cadherins metazoan-specific); RR21 Fig 2a ("cadherin"); BK17 intro
+alpha-catenin	adhesion	CTNNA1,CTNNA2,CTNNA3		pre-Holozoa					RR21 Fig 2a
+Fermitin	adhesion	FERMT1,FERMT2,FERMT3		Metazoa					RR21 Fig 2b
+Dystroglycan	adhesion	DAG1	pre-Metazoa	Metazoa					SP17 Fig 3b; RR21 Fig 2b: the two reviews disagree
+Hemicentin	adhesion	HMCN1,HMCN2		Metazoa				Hemicentin	RR21 Fig 2b
+Vinculin	cytoskeleton	VCL	pre-Metazoa	pre-Holozoa					SP17 Fig 3b; RR21 Fig 2a
+Talin	cytoskeleton	TLN1,TLN2	pre-Metazoa	pre-Holozoa					SP17 Fig 3b; RR21 Fig 2a
+Sarcoglycans	adhesion	SGCA,SGCB,SGCD,SGCE,SGCG,SGCZ	pre-Metazoa	Holozoa					SP17 Fig 3b; RR21 Fig 2a
+Laminins	extracellular matrix	LAMA1,LAMA2,LAMA3,LAMA4,LAMA5,LAMB1,LAMB2,LAMB3,LAMB4,LAMC1,LAMC2,LAMC3	pre-Metazoa	Holozoa				Laminin	SP17 Fig 3b; RR21 Fig 2a
+Collagen IV	extracellular matrix	COL4A1,COL4A2,COL4A3,COL4A4,COL4A5,COL4A6	pre-Metazoa	Holozoa					SP17 Fig 3b ("collagen"); RR21 Fig 2a
+ERM	cytoskeleton	EZR,RDX,MSN	pre-Metazoa	Holozoa	Choanozoa			Merlin (NF2)	SP17 Fig 3b; RR21 Fig 2a; BK17 (choanozoan-specific)
+Whirlin	cytoskeleton	WHRN			Choanozoa				BK17 (choanozoan-specific)
+Espin	cytoskeleton	ESPN,ESPNL		Metazoa					RR21 Fig 2b
+Fascin	cytoskeleton	FSCN1,FSCN2,FSCN3	pre-Metazoa	Holozoa					SP17 Fig 3b; RR21 Fig 2a
+Brachyury	transcription factor	TBXT	pre-Metazoa	Holozoa	Holozoa			Brachyury	SP17 Fig 3b; RR21 Fig 2a; BK17 (stem-holozoan ancestry)
+T-box	transcription factor	TBX1,TBX2,TBX3,TBX4,TBX5,TBX6,TBX10,TBX15,TBX18,TBX19,TBX20,TBX21,TBX22,TBXT,EOMES,TBR1,MGA	Holozoa						SP17 p506 (TF classes of holozoan origin)
+p53 family	transcription factor	TP53,TP63,TP73	Holozoa	Holozoa				p53/p63/p73	SP17 p506; RR21 Fig 2a
+RUNX	transcription factor	RUNX1,RUNX2,RUNX3	Holozoa	Holozoa	Holozoa			RUNX	SP17 p506; RR21 Fig 2a; BK17
+NF-kB/Rel	transcription factor	NFKB1,NFKB2,RELA,RELB,REL	Holozoa	Holozoa				RHD (NF-kB/Rel/NFAT)	SP17 p506; RR21 Fig 2a
+Myc	transcription factor	MYC,MYCN,MYCL	pre-Metazoa	Holozoa	pre-Metazoa				SP17 Fig 3b; RR21 Fig 2a; BK17 (choanoflagellate ortholog)
+CSL	transcription factor	RBPJ,RBPJL	pre-Metazoa						SP17 Fig 3b
+MEF2	transcription factor	MEF2A,MEF2B,MEF2C,MEF2D	pre-Metazoa	pre-Holozoa					SP17 Fig 3b; RR21 Fig 2a
+RFX	transcription factor	RFX1,RFX2,RFX3,RFX4,RFX5,RFX6,RFX7,RFX8	pre-Metazoa	pre-Holozoa					SP17 Fig 3b; RR21 Fig 2a
+TALE homeobox	transcription factor	PBX1,PBX2,PBX3,PBX4,MEIS1,MEIS2,MEIS3,PKNOX1,PKNOX2,IRX1,IRX2,IRX3,IRX4,IRX5,IRX6,TGIF1,TGIF2,MKX	pre-Metazoa	pre-Holozoa					SP17 Fig 3b; RR21 Fig 2a
+LIM homeobox	transcription factor	LHX1,LHX2,LHX3,LHX4,LHX5,LHX6,LHX8,LHX9,LMX1A,LMX1B,ISL1,ISL2		Holozoa					RR21 Fig 2a, p5
+Jun/Fos	transcription factor	JUN,JUNB,JUND,FOS,FOSB,FOSL1,FOSL2		Holozoa					RR21 Fig 2a
+ETS	transcription factor	ETS1,ETS2,ERG,FLI1,FEV,ELK1,ELK3,ELK4,ETV1,ETV2,ETV3,ETV4,ETV5,ETV6,ETV7,GABPA,SPI1,SPIB,SPIC,ELF1,ELF2,ELF3,ELF4,ELF5,EHF,SPDEF,ERF	Metazoa	Metazoa					SP17 p503, p506; RR21 Fig 2b
+SOX	transcription factor	SOX1,SOX2,SOX3,SOX4,SOX5,SOX6,SOX7,SOX8,SOX9,SOX10,SOX11,SOX12,SOX13,SOX14,SOX15,SOX17,SOX18,SOX21,SOX30,SRY		Metazoa			Metazoa		RR21 Fig 2b; Richter text
+PAX	transcription factor	PAX1,PAX2,PAX3,PAX4,PAX5,PAX6,PAX7,PAX8,PAX9		Metazoa	Metazoa		Metazoa	PAX	RR21 Fig 2b; BK17 intro; Richter text
+Nuclear receptors	transcription factor	NR1D1,NR1D2,NR1H2,NR1H3,NR1H4,NR1I2,NR1I3,NR2C1,NR2C2,NR2E1,NR2E3,NR2F1,NR2F2,NR2F6,NR3C1,NR3C2,NR4A1,NR4A2,NR4A3,NR5A1,NR5A2,NR6A1,NR0B1,NR0B2,THRA,THRB,RARA,RARB,RARG,PPARA,PPARD,PPARG,RORA,RORB,RORC,VDR,HNF4A,HNF4G,RXRA,RXRB,RXRG,ESR1,ESR2,ESRRA,ESRRB,ESRRG,AR,PGR	Metazoa						SP17 p503, p506 (new TF class at the root of Metazoa)
+Doublesex (DMRT)	transcription factor	DMRT1,DMRT2,DMRT3,DMRTA1,DMRTA2,DMRTB1,DMRTC2	Metazoa						SP17 p503, p506
+IRF	transcription factor	IRF1,IRF2,IRF3,IRF4,IRF5,IRF6,IRF7,IRF8,IRF9	Metazoa						SP17 p503, p506
+p300/CBP	chromatin	EP300,CREBBP	Holozoa						SP17 p506 (histone acetyltransferase of holozoan origin)
+CTCF	chromatin	CTCF,CTCFL	Bilateria						SP17 p507-508 (absent in non-bilaterians)
+Somatostatin/galanin receptors	signalling	SSTR1,SSTR2,SSTR3,SSTR4,SSTR5,GALR1,GALR2,GALR3				Metazoa			FG20 (highly duplicated in animals, virtually no outgroup homologs)

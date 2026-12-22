@@ -1,0 +1,42 @@
+family	seeds	path_anchor	expected	notes
+integrin_beta	ITB1_HUMAN	ITB1_HUMAN	Holozoa-wide; human ITB1/3/5/6/7/8; sponge integrins expected in the same family	-
+integrin_alpha	ITA5_HUMAN,ITAV_HUMAN	ITA5_HUMAN	integrin alpha present in Capsaspora (XP_004347912.2) and animals	-
+p53_p63_p73	P53_HUMAN,P63_HUMAN,P73_HUMAN	P53_HUMAN	P53 family in holozoans (choanoflagellates: S. rosetta XP_004991397.1); Capsaspora/Creolimax p53 only weakly supported	-
+RUNX	RUNX1_HUMAN	RUNX1_HUMAN	Runx in Capsaspora (XP_004365751.1, XP_011270009.1) and animals	-
+hedgehog	SHH_HUMAN	SHH_HUMAN	fusion of the extra (hedge) domain only in animals	-
+RHD_NFkB_NFAT	NFKB1_HUMAN,TF65_HUMAN,NFAC1_HUMAN	NFKB1_HUMAN	Rel homology domain proteins and NFAT arose from a duplication around the onset of animals; ichthyosporeans/filastereans one-to-many; choanoflagellates two orthologs (independent duplication); further vertebrate duplications	-
+NELF-A	NELFA_HUMAN	NELFA_HUMAN	Capsaspora NELF-A XP_004348328.1	-
+COQ5	COQ5_HUMAN	COQ5_HUMAN	conserved in all eukaryotes (control)	-
+COX15	COX15_HUMAN	COX15_HUMAN	conserved in all eukaryotes (control)	-
+RPL8	RL8_HUMAN	RL8_HUMAN	universal ribosomal protein uL2 (control)	-
+YAP1	YAP1_HUMAN	YAP1_HUMAN	Yorkie/YAP, holozoan	-
+SMIM20	Q8N5G0	Q8N5G0	small integral membrane protein; S. rosetta ortholog XP_004990696.1 (PTSG_08446)	-
+Eph_receptor	ENSP00000420338	ENSP00000420338	table row 'Ephrin' with seed ENSP00000420338 = EPHB1 (Eph receptor tyrosine kinase)	-
+PDLIM1	PDLI1_HUMAN	PDLI1_HUMAN	PDZ-LIM	-
+PTPRA	PTPRA_HUMAN	PTPRA_HUMAN	receptor protein tyrosine phosphatase	-
+centralspindlin	KIF23_HUMAN,RGAP1_HUMAN	RGAP1_HUMAN	centralspindlin complex (KIF23/MKLP1 + RACGAP1/CYK-4)	-
+ECT2	ECT2_HUMAN	ECT2_HUMAN	RhoGEF ECT2	-
+coronin	COR1A_HUMAN,CORO7_HUMAN	COR1A_HUMAN	7 coronins in human: 1-6 single WD40 propeller, CORO7 double	-
+laminin	LAMB1_HUMAN,LAMA5_HUMAN,LAMC1_HUMAN	LAMB1_HUMAN	domain change	-
+Wnt	WNT1_HUMAN	WNT1_HUMAN	WNT pathway, anus/mouth axis	-
+TGFb_BMP	TGFB1_HUMAN,BMP4_HUMAN	BMP4_HUMAN	TGFbeta/BMP, perpendicular axis	-
+PAX	PAX6_HUMAN	PAX6_HUMAN	paired box TFs	-
+brachyury	TBXT_HUMAN	TBXT_HUMAN	T-box (GATA-brachyury)	-
+merlin	MERL_HUMAN	MERL_HUMAN	NF2/merlin (ERM family)	-
+copine	CPNE1_HUMAN	CPNE1_HUMAN	copines: human brain and Paramecium	-
+ferlin	DYSF_HUMAN	DYSF_HUMAN	table: metazoa only	-
+Unc13	UN13A_HUMAN,B3RRI8,Q8RX56,O13683	UN13A_HUMAN	extended Unc13 family diverged from an ancestral Unc13 before metazoa (homologs in choanoflagellates)	-
+CCM3_PDCD10	PDC10_HUMAN	PDC10_HUMAN	animals, choanoflagellates, filastereans, ichthyosporeans, Corallochytrium	-
+hemicentin	HMCN1_HUMAN	HMCN1_HUMAN	large multidomain (Ig/EGF) protein	-
+cadherin	CADH1_HUMAN	CADH1_HUMAN	classical cadherins	-
+histone_H4	HUMAN11373	HUMAN11373	core histone of the nucleosome, all eukaryotes (LECA); ultra-conserved	-
+histone_H3	HUMAN83369,CAEEL11699	HUMAN83369	core histone of the nucleosome, all eukaryotes (LECA); replication-dependent H3.1/H3.2 and replacement H3.3	-
+histone_H2A	H2A1B_HUMAN,H2AZ_HUMAN,H2AX_HUMAN	H2A1B_HUMAN	core histone of the nucleosome, all eukaryotes (LECA); H2A.Z and H2AX ancient variants	-
+histone_H2B	HUMAN83391	HUMAN83391	core histone of the nucleosome, all eukaryotes (LECA)	-
+histone_H1	H14_HUMAN	H14_HUMAN	linker histone, in most eukaryotes but divergent	-
+NAP1	NP1L1_HUMAN	NP1L1_HUMAN	nucleosome assembly protein, all eukaryotes (NAP1 in yeast and plants)	-
+ASF1	ASF1A_HUMAN	ASF1A_HUMAN	H3-H4 histone chaperone, all eukaryotes	-
+FACT_SPT16	SP16H_HUMAN	SP16H_HUMAN	FACT nucleosome reorganisation complex, all eukaryotes	-
+FACT_SSRP1	SSRP1_HUMAN	SSRP1_HUMAN	FACT nucleosome reorganisation complex, all eukaryotes	-
+CAF1B	CAF1B_HUMAN	CAF1B_HUMAN	chromatin assembly factor 1 subunit B (replication-coupled H3-H4 deposition), all eukaryotes	-
+HIRA	HIRA_HUMAN	HIRA_HUMAN	H3.3 chaperone of the HIR complex, all eukaryotes	-

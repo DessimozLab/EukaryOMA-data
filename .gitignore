@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.part
+slurm_logs/
+# outputs of the steps, in the layout of EukaryOMA-figures (which tracks them)
+/figure_sources/
+/data/
+/checks/
